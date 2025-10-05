@@ -1,0 +1,33 @@
+/* theme.css */
+
+:root {
+  --color-primary: #4A90E2;
+  --color-secondary: #50E3C2;
+  --color-accent: #F5A623;
+  --color-dark: #2C3E50;
+  --color-light: #ECF0F1;
+  --color-text-dark: #333;
+  --color-text-light: #f9f9f9;
+  --color-background-light: #f8f8f8;
+  --color-background-dark: #e0e0e0;
+  --color-border: #ccc;
+  --color-error: #e74c3c;
+  --color-success: #2ecc71;
+}
+
+/* Utility classes based on theme colors */
+.text-primary { color: var(--color-primary); }
+.bg-primary { background-color: var(--color-primary); }
+.border-primary { border-color: var(--color-primary); }
+
+.text-secondary { color: var(--color-secondary); }
+.bg-secondary { background-color: var(--color-secondary); }
+
+.text-accent { color: var(--color-accent); }
+.bg-accent { background-color: var(--color-accent); }
+
+.text-dark { color: var(--color-dark); }
+.bg-dark { background-color: var(--color-dark); }
+
+.text-light { color: var(--color-light); }
+.bg-light { background-color: var(--color-light); }
