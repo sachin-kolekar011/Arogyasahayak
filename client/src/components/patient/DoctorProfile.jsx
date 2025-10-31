@@ -378,7 +378,7 @@ const DoctorProfile = () => {
     try {
       setLoading(true);
       const response = await axios.get(`/api/doctorsN/${doctorId}`);
-      console.log(response.data);
+      console.log(response.data.data);
       if (response.data.success) {
         setDoctor(response.data.data);
       } else {

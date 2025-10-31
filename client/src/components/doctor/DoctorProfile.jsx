@@ -601,7 +601,7 @@ const DoctorProfile = () => {
       console.log(response);
       console.log(response.data.success);
       if (response.data.success) {
-        console.log("SUcess")
+        console.log("Success")
         setProfile(response.data.data);
         setTempProfile(response.data.data);
       }

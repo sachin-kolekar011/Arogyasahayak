@@ -158,6 +158,8 @@ const doctorControllerN = {
     try {
       const { doctorId } = req.params;
       const updateData = req.body;
+      console.log(updateData);
+      console.log(doctorId);
       
       // Validate required fields for update
       if (Object.keys(updateData).length === 0) {

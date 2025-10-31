@@ -19,7 +19,7 @@ const BookAppointment = () => {
   // Simulated doctor data (in a real app, this would come from an API)
   const allDoctors = [
     {
-      id: 'DOC001',
+      id: '1',
       name: 'Dr. Rajeev Ardey',
       photo: 'https://www.docgenie.in/assets/images/doctorspic/rajeevArdey.jpg',
       qualifications: [
@@ -35,7 +35,7 @@ const BookAppointment = () => {
       availability: ['Mon, Wed, Fri: 10 AM - 5 PM', 'Tue, Thu: 2 PM - 7 PM']
     },
     {
-      id: 'DOC002',
+      id: '2',
       name: 'Dr. Vishwas Madhav Thakur',
       photo: 'https://www.docgenie.in/assets/images/doctorspic/rajeevArdey.jpg',
       qualifications: [
@@ -52,7 +52,7 @@ const BookAppointment = () => {
       availability: ['Mon-Fri: 9 AM - 4 PM', 'Sat: 10 AM - 2 PM']
     },
     {
-      id: 'DOC003',
+      id: '3',
       name: 'Dr. Yogesh Jain',
       photo: 'https://via.placeholder.com/150',
       qualifications: [

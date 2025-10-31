@@ -109,10 +109,6 @@ const DoctorModelN = {
   : (doctor.languages || '[]').startsWith('[')
     ? JSON.parse(doctor.languages)
     : (doctor.languages || '').split(',').map(lang => lang.trim()),
-
-
-
-
       qualifications: qualifications.map(q => q.qualification_text),
       specializations: specializations.map(s => s.specialization_name),
       conditions: conditions.map(c => c.condition_name),
@@ -121,7 +117,16 @@ const DoctorModelN = {
       awards: awards.map(a => a.award_text),
       memberships: memberships.map(m => m.membership_name),
       availability: availability.reduce((acc, curr) => {
-        acc[curr.day_of_week] = JSON.parse(curr.time_slots || '[]');
+        // acc[curr.day_of_week] = JSON.parse(curr.time_slots || '[]');
+        acc[curr.day_of_week] = typeof curr.time_slots === 'string'
+  ? (curr.time_slots.trim().startsWith('[')
+      ? JSON.parse(curr.time_slots)
+      : curr.time_slots.split(',').map(slot => slot.trim()))
+  : Array.isArray(curr.time_slots)
+    ? curr.time_slots
+    : [];
+
+    // console.log('time_slots type:', typeof curr.time_slots, curr.time_slots);
         return acc;
       }, {}),
       registrations: registrations.map(r => r.registration_text),

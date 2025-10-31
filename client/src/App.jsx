@@ -324,6 +324,8 @@ import FamilyConnectedPatientsPage from './pages/family/FamilyConnectedPatientsP
 
 import DoctorProfilePage from './pages/patient/DoctorProfilePage';
 import DoctorProfilePage1 from './components/doctor/DoctorProfile';
+import DoctorProfilePage2 from './pages/doctor/DoctorProfilePage';
+
 import BookAppointmentPage from './pages/patient/BookAppointmentPage';
 import AppointmentRequestPage from './pages/patient/AppointmentRequestPage';
 import MedicalHistoryPage from './pages/patient/MedicalHistoryPage';
@@ -388,13 +390,13 @@ function App() {
 
                   <Route path="/doctor/profile/:id" element={
                     // <PrivateRoute roles={['doctor']}>
-                      <DoctorProfilePage1/>
+                      <DoctorProfilePage2/>
                     // </PrivateRoute>
                   }/>
 
                   <Route path="/doctor/profile/:id" element={
                     // <PrivateRoute roles={['doctor']}>
-                      <DoctorProfilePage/>
+                      <DoctorProfilePage2/>
                     // </PrivateRoute>
                   }/>
                   <Route path="/doctor/patients" element={
